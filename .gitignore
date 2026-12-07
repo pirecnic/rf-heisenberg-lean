@@ -1,0 +1,4 @@
+.lake/
+.install/
+*.olean
+*.ilean
