@@ -35,11 +35,7 @@ Each unordered edge meeting the box is counted once, including every edge crossi
 **Theorem (continuous-circle (T.2)).** For every integer $d\ge5$ there are constants $C_d>0$ and $\lambda_d>0$, depending only on $d$, such that for every $J,t>0$ with $0<\lambda=t/J\le\lambda_d$ and every integer $N\ge\lceil\lambda^{-2}\rceil$,
 
 $$
-\mathbb E_g\left[
-  \max_{U\in\mathcal M_{N,\infty}(g)}
-  \frac{1}{N^d}\sum_{x\in\Lambda_N} d_{\mathbb T}(U_x,p)^2
-\right]\le C_d\lambda^2 .
-\tag{T.2}
+\mathbb E_g\left[\max_{U\in\mathcal M_{N,\infty}(g)} \frac{1}{N^d}\sum_{x\in\Lambda_N} d_{\mathbb T}(U_x,p)^2\right]\le C_d\lambda^2 .
 $$
 
 The maximum is taken separately for each realization $g$ before the expectation over the product field law. The same constants apply to all eligible $J,t,N$. [Lean statement](RFHeisenberg/Statement.lean) · [Proof](RFHeisenberg/ContinuousT2.lean)
