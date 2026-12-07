@@ -1,6 +1,6 @@
 # RFHeisenberg: Zero-temperature boundary selection for the random-field XY model
 
-This Lean 4 repository formalizes the **continuous-circle case of (T.2)** in Theorem 1.1 of the manuscript *方形随机场硬时钟模型的零温边界选态* (6 December 2026, main text, p. 1). For nearest-neighbor XY spins in dimension $d\ge5$ with independent square-uniform random fields, a constant exterior spin selects ground states whose mean squared angular deviation from that spin is of order at most $(t/J)^2$ in disorder expectation. The estimate holds for every sufficiently large box at fixed weak disorder and takes the worst case over all ground states of each field realization.
+This Lean 4 repository formalizes the **continuous-circle case of (T.2)** in Theorem 1.1 of the manuscript *Zero-Temperature Boundary Selection in the Hard Clock Model with Square-Uniform Random Fields* (translated title, 6 December 2026, main text, p. 1). For nearest-neighbor XY spins in dimension $d\ge5$ with independent square-uniform random fields, a constant exterior spin selects ground states whose mean squared angular deviation from that spin is of order at most $(t/J)^2$ in disorder expectation. The estimate holds for every sufficiently large box at fixed weak disorder and takes the worst case over all ground states of each field realization.
 
 ## Result and verification
 
